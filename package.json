@@ -42,7 +42,7 @@
     "next-auth": "^4.21.1",
     "next-i18next": "^13.2.2",
     "next-intl": "^2.20.0",
-    "next-themes": "^0.2.1",
+    "next-themes": "^0.4.6",
     "next-translate": "^2.0.3",
     "nextra": "^2.2.3",
     "nextra-theme-docs": "^2.2.3",
